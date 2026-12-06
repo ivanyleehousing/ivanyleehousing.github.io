@@ -25,8 +25,9 @@
 
         html,
         body {
-            height: 100%;
-            overflow: hidden;
+            height: auto;
+            min-height: 100%;
+            overflow: auto;
             background: var(--bg)
         }
 
@@ -38,22 +39,23 @@
         }
 
         #stage {
-            position: absolute;
+            position: relative;
             top: 0;
             left: 0;
             width: 1250px;
-            height: 1935px
+            height: auto
         }
 
         .wrap {
             width: 1250px;
-            height: 1935px;
+            height: auto;
+            min-height: 1935px;
             padding: 14px;
             background: var(--bg);
             display: flex;
             flex-direction: column;
             gap: 8px;
-            overflow: hidden
+            overflow: visible
         }
 
         .masthead {
@@ -131,10 +133,10 @@
         }
 
         .dashboard-content {
-            flex: 1;
+            flex: none;
             min-height: 0;
             display: grid;
-            grid-template-rows: 1.02fr .92fr .88fr 1.9fr;
+            grid-template-rows: auto auto auto auto;
             gap: 8px
         }
 
